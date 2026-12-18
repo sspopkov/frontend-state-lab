@@ -1,0 +1,26 @@
+.experiments {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 10px;
+  margin-top: 18px;
+}
+.experiments button {
+  justify-content: flex-start;
+}
+summary {
+  font-weight: 600;
+  cursor: pointer;
+  padding: 9px;
+}
+pre {
+  overflow: auto;
+  max-height: 360px;
+  background: #1f2339;
+  color: #d9e7ff;
+  padding: 16px;
+  border-radius: 10px;
+}
+li {
+  overflow-wrap: anywhere;
+  margin-bottom: 6px;
+}

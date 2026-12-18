@@ -1,0 +1,5 @@
+dist
+coverage
+public/mockServiceWorker.js
+package-lock.json
+.tmp
